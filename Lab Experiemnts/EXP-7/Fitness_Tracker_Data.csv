@@ -1,0 +1,7 @@
+User_ID,Gender,Age,Daily_Steps,Active_Minutes,Calories_Burned,Sleep_Hours,Resting_HR
+W01,Female,24,9500,62,2150,7.2,64
+W02,Male,31,6200,35,2400,6.1,72
+W03,Female,45,11200,80,2300,7.8,60
+W04,Male,27,4300,20,2050,5.5,78
+W05,Female,38,8100,55,2000,6.9,66
+W06,Male,52,7400,48,2250,6.4,70

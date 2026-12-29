@@ -1,0 +1,7 @@
+Player_ID,Team,Role,Matches,Runs,Balls_Faced,Fours,Sixes,Strike_Rate
+P01,Team_A,Opener,14,520,380,48,22,136.8
+P02,Team_B,Middle,13,410,290,30,25,141.4
+P03,Team_C,Opener,14,610,420,55,30,145.2
+P04,Team_D,Finisher,12,260,160,15,21,162.5
+P05,Team_E,Middle,14,380,300,28,14,126.7
+P06,Team_F,Finisher,11,210,140,12,16,150.0

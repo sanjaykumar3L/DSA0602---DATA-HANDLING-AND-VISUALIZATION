@@ -1,0 +1,7 @@
+Date,Plant,Irradiance_W_m2,Module_Temp_C,Ambient_Temp_C,DC_Power_kW,AC_Power_kW,Cloud_Cover_pct
+2025-04-01,Plant_A,820,48,34,410,395,10
+2025-04-01,Plant_B,760,45,33,372,356,18
+2025-04-02,Plant_A,540,39,30,265,252,55
+2025-04-02,Plant_B,610,41,31,300,287,40
+2025-04-03,Plant_A,880,51,35,438,421,5
+2025-04-03,Plant_B,690,44,32,341,327,28
