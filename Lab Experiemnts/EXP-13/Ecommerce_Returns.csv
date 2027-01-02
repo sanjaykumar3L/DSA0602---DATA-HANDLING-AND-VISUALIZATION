@@ -1,0 +1,7 @@
+Order_ID,Category,Price_Rs,Discount_pct,Delivery_Days,Returned,Return_Reason,Customer_Rating
+R01,Fashion,1299,40,5,Yes,Size Issue,2
+R02,Electronics,18999,10,3,No,None,5
+R03,Fashion,899,50,6,Yes,Quality,1
+R04,Home,2499,20,4,No,None,4
+R05,Electronics,7499,15,7,Yes,Damaged,2
+R06,Beauty,599,30,2,No,None,4

@@ -1,0 +1,7 @@
+Log_ID,Attack_Type,Target_Server,Packets,Bytes_KB,Duration_sec,Severity,Detected_By
+L01,DDoS,Web,52000,8200,340,5,Firewall
+L02,Phishing,Mail,120,45,12,3,Email Filter
+L03,Malware,Database,3400,980,85,4,Antivirus
+L04,Brute Force,Auth,8800,620,600,3,IDS
+L05,SQL Injection,Database,450,150,30,4,WAF
+L06,DDoS,Web,47000,7600,290,5,Firewall
